@@ -4,6 +4,9 @@
   "description": "",
   "main": "server.js",
   "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "test": "node --test",
     "dev": "nodemon server.js",
